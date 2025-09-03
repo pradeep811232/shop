@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Commerce | </title>
+  <meta name="description" content="Simple, modern e‑commerce website with Home, Shop, Services, Pricing, About, Contact, and Sign In." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#home" class="logo" aria-label="Go to Home">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        pk Shop
+      </a>
+      <img src="image/headphones.jpg" alt="Gaming Headphones" class="header-image" style="height: 30px; border-radius: 5px; margin-left: 10px;">
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact Us</a>
+        <button class="btn btn-outline" id="openSignIn">Sign In</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="section hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <h1>Shop smarter with style</h1>
+        <p>Your one‑stop online store for fashion, electronics, and more. Discover curated collections and unbeatable prices.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Shop Now</a>
+          <a href="#pricing" class="btn btn-ghost">View Pricing</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="image/featured-product-new.jpg" alt="Featured Product" class="hero-image" style="width: 80%; height: 80%;">
+        <div class="blob b1"></div>
+        <div class="blob b2"></div>
+        <div class="blob b3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop -->
+  <section id="shop" class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="grid products">
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/headphones.jpg" alt="Smart Headphones" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Smart Headphones</h3>
+            <p>Immersive sound with noise cancellation.</p>
+            <div class="price-row"><span class="price"> 500</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/fitness.jpeg" alt="Fitness Tracker" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Fitness Tracker</h3>
+            <p>Track your health and daily activities.</p>
+            <div class="price-row"><span class="price">300</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/speaker.webp" alt="Wireless Speaker" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Wireless Speaker</h3>
+            <p>Powerful bass with 12h battery life.</p>
+            <div class="price-row"><span class="price">700</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/sneakers.jpeg" alt="Casual Sneakers" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Casual Sneakers</h3>
+            <p>Comfortable and stylish everyday wear.</p>
+            <div class="price-row"><span class="price">800</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/smartwatch.png" alt="Smart Watch" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Smart Watch</h3>
+            <p>Stay connected with notifications.</p>
+            <div class="price-row"><span class="price">600</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+        <article class="card product">
+          <div class="product-media">
+            <img src="image/backpack.png" alt="Backpack" style="width: 80%; height: 80%; object-fit: cover; border-radius: 12px;">
+          </div>
+          <div class="card-body">
+            <h3>Backpack</h3>
+            <p>Durable and spacious with laptop sleeve.</p>
+            <div class="price-row"><span class="price">650</span><button class="btn btn-sm">Add to Cart</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Our Services</h2>
+      <div class="grid services">
+        <article class="card service">
+          <div class="icon">🚚</div>
+          <h3>Free & Fast Shipping</h3>
+          <p>Enjoy free shipping on orders over 50 with lightning‑fast delivery.</p>
+        </article>
+        <article class="card service">
+          <div class="icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Our friendly team is always here to help via chat, email, or phone.</p>
+        </article>
+        <article class="card service">
+          <div class="icon">🔒</div>
+          <h3>Secure Payments</h3>
+          <p>All transactions are protected with industry‑leading security.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="section-title">Pricing</h2>
+      <div class="grid pricing">
+        <article class="card tier">
+          <h3>Basic</h3>
+          <p class="tier-price">Free</p>
+          <ul class="tier-list">
+            <li>Browse products</li>
+            <li>Standard support</li>
+            <li>Newsletter access</li>
+          </ul>
+          <button class="btn btn-block">Choose</button>
+        </article>
+        <article class="card tier popular">
+          <div class="badge">Popular</div>
+          <h3>Plus</h3>
+          <p class="tier-price">$9/mo</p>
+          <ul class="tier-list">
+            <li>Exclusive deals</li>
+            <li>Priority support</li>
+            <li>Fast shipping</li>
+          </ul>
+          <button class="btn btn-block btn-primary">Choose</button>
+        </article>
+        <article class="card tier">
+          <h3>Pro</h3>
+          <p class="tier-price">$19/mo</p>
+          <ul class="tier-list">
+            <li>Premium discounts</li>
+            <li>VIP support</li>
+            <li>Early access</li>
+          </ul>
+          <button class="btn btn-block">Choose</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section alt">
+    <div class="container">
+      <h2 class="section-title">About Us</h2>
+      <div class="about">
+        <p>
+          We are a passionate team building a modern shopping experience for everyone. Our mission is to bring quality products, fair prices, and delightful service to your fingertips.
+        </p>
+        <ul class="about-list">
+          <li>Curated collections</li>
+          <li>Customer‑first philosophy</li>
+          <li>Sustainable packaging</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <form id="contactForm" class="card form" novalidate>
+        <div class="form-row">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="John Doe" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+        </div>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+        </label>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="form-note" id="contactNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Developed by Pradeep Kumar</p>
+      <div class="socials" aria-label="Social Links">
+        <a href="#" aria-label="Twitter">🕊️</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Facebook">📘</a>
+      </div>
+      <img src="image/laptop.jpg" alt="Laptop" class="footer-image" style="margin-top: 10px; max-width: 100px; border-radius: 5px;">
+    </div>
+  </footer>
+
+  <!-- Sign In Modal -->
+  <div class="modal" id="signInModal" role="dialog" aria-modal="true" aria-labelledby="signInTitle" hidden>
+    <div class="modal-backdrop" id="closeSignIn"></div>
+    <div class="modal-content card">
+      <div class="modal-head">
+        <h3 id="signInTitle">Sign In</h3>
+        <button class="icon-btn" id="xClose" aria-label="Close">✕</button>
+      </div>
+      <form id="signInForm" class="form" novalidate>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Password
+          <input type="password" name="password" placeholder="••••••••" minlength="6" required />
+        </label>
+        <button class="btn btn-primary btn-block" type="submit">Sign In</button>
+        <p class="form-note" id="signInNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
